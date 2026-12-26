@@ -1,0 +1,46 @@
+{
+  "manifest_version": "0.2",
+  "name": "openaire-search",
+  "display_name": "OpenAIRE Search",
+  "version": "1.0.1",
+  "description": "Search OpenAIRE for publications, datasets, software and funded research projects. No key needed. Not affiliated with OpenAIRE.",
+  "author": {
+    "name": "Moutaman M. Abbas",
+    "url": "https://github.com/Moutamanro"
+  },
+  "license": "MIT",
+  "server": {
+    "type": "node",
+    "entry_point": "server.cjs",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/server.cjs"
+      ]
+    }
+  },
+  "tools": [
+    {
+      "name": "search_research",
+      "description": "Search publications, datasets and software"
+    },
+    {
+      "name": "search_projects",
+      "description": "Search funded research projects"
+    }
+  ],
+  "compatibility": {
+    "platforms": [
+      "win32",
+      "darwin",
+      "linux"
+    ],
+    "runtimes": {
+      "node": ">=20"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Moutamanro/openaire-mcp"
+  }
+}

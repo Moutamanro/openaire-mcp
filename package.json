@@ -1,0 +1,26 @@
+{
+  "name": "openaire-mcp",
+  "version": "1.0.1",
+  "private": true,
+  "description": "MCP server to search OpenAIRE for publications, datasets, software and funded projects",
+  "author": "Moutaman M. Abbas",
+  "license": "MIT",
+  "repository": "github:Moutamanro/openaire-mcp",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "esbuild src/index.js --bundle --platform=node --target=node20 --format=cjs --outfile=extension/server.cjs",
+    "pack": "npm run build && npx -y @anthropic-ai/mcpb@2.1.2 pack extension openaire-search.mcpb",
+    "start": "node src/index.js",
+    "test": "node --test src/openaire.test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
