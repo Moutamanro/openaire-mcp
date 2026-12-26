@@ -3,7 +3,7 @@ import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js'
 import { z } from 'zod';
 import { cleanProduct, cleanProject, get, projectParams, reply, researchParams } from './openaire.js';
 
-const server = new McpServer({ name: 'openaire', version: '1.0.1' });
+const server = new McpServer({ name: 'openaire', version: '1.0.2' });
 const paging = { limit: z.number().int().min(1).max(50).default(10), page: z.number().int().min(1).default(1) };
 const readOnly = { readOnlyHint: true, openWorldHint: true };
 const need = (args, fields) => { if (!fields.some((f) => args[f])) throw new Error(`Give at least one of: ${fields.join(', ')}.`); };

@@ -60,6 +60,10 @@ Then add the server with the full path to your copy:
 
 `npm test` runs the unit tests, which need no network. `npm run pack` builds `openaire-search.mcpb`. The server uses the parameter-based V3 of the [OpenAIRE Graph API](https://graph.openaire.eu/docs/apis/graph-api/).
 
+## How to cite
+
+Use the "Cite this repository" button on GitHub, or see [CITATION.cff](CITATION.cff).
+
 ## Data and licence
 
 The records come from the OpenAIRE Graph, which is licensed under CC BY. Acknowledge OpenAIRE when you use them. The code is under the [MIT licence](LICENSE); the libraries bundled in the extension are listed in [THIRD-PARTY-NOTICES.txt](extension/THIRD-PARTY-NOTICES.txt).

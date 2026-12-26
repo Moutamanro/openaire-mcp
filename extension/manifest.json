@@ -2,7 +2,7 @@
   "manifest_version": "0.2",
   "name": "openaire-search",
   "display_name": "OpenAIRE Search",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Search OpenAIRE for publications, datasets, software and funded research projects. No key needed. Not affiliated with OpenAIRE.",
   "author": {
     "name": "Moutaman M. Abbas",

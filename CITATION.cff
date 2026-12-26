@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "openaire-mcp: search OpenAIRE from Claude and other MCP clients"
+abstract: >-
+  A Model Context Protocol (MCP) server that searches the OpenAIRE Graph for
+  publications, research datasets, software and funded research projects from
+  Claude and other MCP clients. No account or API key is needed. This is an
+  unofficial project, not affiliated with OpenAIRE. The code was written with
+  Claude (Anthropic).
+authors:
+  - given-names: Moutaman M.
+    family-names: Abbas
+    orcid: "https://orcid.org/0009-0007-8115-6056"
+    affiliation: "Faculty of Civil Engineering, Transilvania University of Brașov, Brașov, Romania"
+version: 1.0.2
+date-released: "2026-12-26"
+license: MIT
+repository-code: "https://github.com/Moutamanro/openaire-mcp"
+keywords:
+  - OpenAIRE
+  - Model Context Protocol
+  - MCP
+  - literature search
+  - research data
+  - open science
+  - Horizon Europe
+  - Claude
