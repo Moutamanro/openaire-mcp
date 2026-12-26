@@ -21,7 +21,7 @@ Example questions:
 
 ### Claude Desktop
 
-1. Download [openaire-search.mcpb](https://github.com/Moutamanro/openaire-mcp/releases/latest/download/openaire-search.mcpb). To build it yourself instead, clone this repository and run `npm ci`, then `npm run pack` (needs Node.js 20 or newer).
+1. Download the `.mcpb` file from the [latest release](https://github.com/Moutamanro/openaire-mcp/releases/latest). To build it yourself instead, clone this repository and run `npm ci`, then `npm run pack` (needs Node.js 20 or newer).
 2. In Claude, open Settings → Extensions → Advanced settings → Install Extension, and choose the file. In newer versions, Extensions is under Settings → Desktop app.
 3. Check that the extension says Enabled.
 
