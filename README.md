@@ -19,17 +19,24 @@ Example questions:
 
 ## Install
 
-You need [Node.js](https://nodejs.org/) 20 or newer to build it.
+### Claude Desktop
+
+1. Download [openaire-search.mcpb](https://github.com/Moutamanro/openaire-mcp/releases/latest/download/openaire-search.mcpb).
+2. In Claude, open Settings → Extensions → Advanced settings → Install Extension, and choose the file. In newer versions, Extensions is under Settings → Desktop app.
+3. Check that the extension says Enabled.
+
+### Other MCP clients
+
+You need [Node.js](https://nodejs.org/) 20 or newer.
 
 ```bash
 git clone https://github.com/Moutamanro/openaire-mcp.git
 cd openaire-mcp
 npm ci
+npm run build
 ```
 
-**Claude Desktop:** run `npm run pack`. It creates `openaire-search.mcpb`. In Claude, open Settings → Extensions → Advanced settings → Install Extension, and choose that file.
-
-**Other MCP clients:** run `npm run build`, then add the server with the full path to your copy:
+Then add the server with the full path to your copy:
 
 ```json
 {
@@ -51,10 +58,10 @@ npm ci
 
 ## Development
 
-`npm test` runs the unit tests, which need no network. The server uses the parameter-based V3 of the [OpenAIRE Graph API](https://graph.openaire.eu/docs/apis/graph-api/).
+`npm test` runs the unit tests, which need no network. `npm run pack` builds `openaire-search.mcpb`. The server uses the parameter-based V3 of the [OpenAIRE Graph API](https://graph.openaire.eu/docs/apis/graph-api/).
 
 ## Data and licence
 
-The records come from the OpenAIRE Graph, which is licensed under CC BY. Acknowledge OpenAIRE when you use them. The code is under the [MIT licence](LICENSE).
+The records come from the OpenAIRE Graph, which is licensed under CC BY. Acknowledge OpenAIRE when you use them. The code is under the [MIT licence](LICENSE); the libraries bundled in the extension are listed in [THIRD-PARTY-NOTICES.txt](extension/THIRD-PARTY-NOTICES.txt).
 
 The code was written with Claude (Anthropic).
